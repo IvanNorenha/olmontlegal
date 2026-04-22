@@ -1,0 +1,41 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS: PÁGINA "CONTACTO"
+========================================= */
+
+/* --- HERO INTERNO --- */
+.hero-interno {
+  background-color: var(--marron-oscuro);
+  padding: 50px 0 50px;
+  text-align: center;
+  color: var(--blanco);
+  border-bottom: 2px solid var(--dorado);
+}
+
+.hero-interno h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-interno p {
+  color: var(--gris-texto);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- AJUSTES DE LA SECCIÓN CONTACTO --- */
+/* Los estilos del formulario ya están en style.css (.seccion6-contacto) */
+/* Aquí solo aseguramos el margen inferior para móviles en esta página específica */
+.contacto-pagina-interna {
+  padding-bottom: calc(80px + env(safe-area-inset-bottom));
+}
+
+@media (max-width: 768px) {
+  .hero-interno {
+    padding: 40px 0 40px;
+  }
+  .hero-interno h1 {
+    font-size: 2.2rem;
+  }
+}

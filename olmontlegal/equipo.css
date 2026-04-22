@@ -1,0 +1,193 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS: PÁGINA "EQUIPO"
+========================================= */
+
+/* --- HERO INTERNO --- */
+.hero-interno {
+  background-color: var(--marron-oscuro);
+  padding: 50px 0 50px;
+  text-align: center;
+  color: var(--blanco);
+  border-bottom: 2px solid var(--dorado);
+}
+
+.hero-interno h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-interno p {
+  color: var(--gris-texto);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- SECCIÓN PRINCIPAL DEL EQUIPO --- */
+.seccion-equipo {
+  background-color: #f9f9f9; 
+  padding: 80px 0;
+  font-family: var(--fuente-texto);
+}
+
+.equipo-encabezado {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px;
+}
+
+.equipo-encabezado h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.2rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 15px;
+}
+
+.equipo-encabezado p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Grid de Equipo */
+.equipo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 columnas en escritorio */
+  gap: 20px;
+}
+
+/* Tarjeta Individual */
+.tarjeta-equipo {
+  background-color: var(--blanco);
+  border: 1px solid #e5e7eb; 
+  border-radius: 12px;
+  padding: 40px 15px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.tarjeta-equipo:hover {
+  transform: translateY(-5px);
+  border-color: var(--dorado);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Círculo de Foto */
+.foto-circular {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden; /* Recorta la foto en círculo */
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0; 
+}
+
+.foto-circular img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Evita deformación */
+  object-position: center;
+}
+
+/* Textos de la tarjeta */
+.tarjeta-equipo h3 {
+  font-family: var(--fuente-titulo);
+  font-size: 1rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 8px;
+  text-transform: uppercase; 
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+  height: 45px; /* Altura fija para alinear textos de 2 líneas */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tarjeta-equipo .cargo {
+  font-size: 0.85rem;
+  color: #666; 
+  margin-bottom: 20px;
+}
+
+/* Botón LinkedIn */
+.btn-linkedin {
+  width: 35px;
+  height: 35px;
+  background-color: #FDF8EC; 
+  color: var(--dorado);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(208, 176, 119, 0.3);
+}
+
+.btn-linkedin:hover {
+  background-color: var(--dorado);
+  color: var(--blanco);
+  border-color: var(--dorado);
+}
+
+/* --- RESPONSIVE EQUIPO --- */
+@media (max-width: 1024px) {
+  .equipo-grid {
+    /* En tablets, 3 columnas */
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .seccion-equipo {
+    /* Padding inferior adaptado para celulares modernos */
+    padding: 60px 0 calc(60px + env(safe-area-inset-bottom));
+  }
+  
+  .equipo-encabezado h2 {
+    font-size: 1.8rem;
+  }
+
+  .equipo-grid {
+    /* 2 COLUMNAS en móvil como solicitaste */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px; 
+  }
+
+  .tarjeta-equipo {
+    padding: 25px 10px; 
+  }
+
+  .foto-circular {
+    width: 70px; 
+    height: 70px;
+  }
+
+  .tarjeta-equipo h3 {
+    font-size: 0.85rem; 
+    height: auto;
+    min-height: 40px;
+  }
+  
+  .tarjeta-equipo .cargo {
+    font-size: 0.75rem;
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .equipo-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,208 @@
+/* =========================================
+   PLANTILLA MAESTRA: DETALLE DE SERVICIOS
+========================================= */
+
+/* --- HERO ESPECÍFICO DE SERVICIO --- */
+.hero-servicio {
+  background-color: var(--marron-oscuro);
+  padding: 60px 0 50px;
+  text-align: center;
+  color: var(--blanco);
+  border-bottom: 2px solid var(--dorado);
+}
+
+.hero-servicio h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.hero-servicio .breadcrumb {
+  font-size: 0.9rem;
+  color: var(--gris-texto);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-servicio .breadcrumb a {
+  color: var(--dorado);
+  text-decoration: none;
+}
+
+.hero-servicio .breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* --- CONTENEDOR PRINCIPAL (2 Columnas) --- */
+.seccion-detalle-servicio {
+  padding: 80px 0;
+  background-color: var(--blanco);
+}
+
+.detalle-grid {
+  display: grid;
+  /* 1fr para el texto (izq), 350px para la barra lateral (der) */
+  grid-template-columns: 1fr 350px;
+  gap: 50px;
+  align-items: start;
+}
+
+/* --- COLUMNA IZQUIERDA: CONTENIDO --- */
+.servicio-contenido {
+  color: #4b5563;
+  line-height: 1.8;
+}
+
+.servicio-imagen {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.servicio-contenido h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 2rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 20px;
+}
+
+.servicio-contenido p {
+  margin-bottom: 20px;
+}
+
+.servicio-contenido h3 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.4rem;
+  color: var(--marron-oscuro);
+  margin: 30px 0 15px;
+}
+
+.servicio-lista {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.servicio-lista li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+}
+
+.servicio-lista li::before {
+  content: '\f058'; /* Icono de check (FontAwesome) */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: var(--dorado);
+  font-size: 1.1rem;
+}
+
+/* --- COLUMNA DERECHA: SIDEBAR --- */
+.servicio-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Tarjeta de Contacto Rápido */
+.sidebar-contacto {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  padding: 30px;
+  border: 1px solid #e5e7eb;
+  border-top: 4px solid var(--dorado);
+  text-align: center;
+}
+
+.sidebar-contacto h3 {
+  font-family: var(--fuente-titulo);
+  color: var(--marron-oscuro);
+  margin-bottom: 15px;
+}
+
+.sidebar-contacto p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.sidebar-contacto .btn-gold {
+  width: 100%;
+}
+
+/* Menú lateral de otros servicios */
+.sidebar-menu {
+  background-color: var(--marron-oscuro);
+  border-radius: 12px;
+  padding: 30px;
+  color: var(--blanco);
+}
+
+.sidebar-menu h3 {
+  font-family: var(--fuente-titulo);
+  margin-bottom: 20px;
+  color: var(--dorado);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 10px;
+}
+
+.sidebar-menu ul {
+  list-style: none;
+}
+
+.sidebar-menu li {
+  margin-bottom: 10px;
+}
+
+.sidebar-menu a {
+  color: #d1d5db;
+  text-decoration: none;
+  display: block;
+  padding: 8px 0;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.activo {
+  color: var(--dorado);
+  padding-left: 10px; /* Efecto de movimiento al pasar el mouse */
+}
+
+.sidebar-menu li:last-child a {
+  border-bottom: none;
+}
+
+/* --- RESPONSIVE DETALLE SERVICIO --- */
+@media (max-width: 992px) {
+  .detalle-grid {
+    grid-template-columns: 1fr; /* Pasa a 1 columna en tablets/móviles */
+  }
+  
+  .servicio-sidebar {
+    /* En móvil, mostramos el sidebar abajo o cambiamos el orden */
+    order: 2; 
+  }
+}
+
+@media (max-width: 768px) {
+  .seccion-detalle-servicio {
+    padding: 50px 0 calc(60px + env(safe-area-inset-bottom));
+  }
+  .hero-servicio h1 {
+    font-size: 2.2rem;
+  }
+  .servicio-imagen {
+    height: 250px;
+  }
+  .servicio-contenido h2 {
+    font-size: 1.8rem;
+  }
+}

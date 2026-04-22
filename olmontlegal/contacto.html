@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto - OLMONT LEGAL</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contacto.css" />
+</head>
+<body>
+
+  <header class="navbar" style="background: var(--marron-oscuro);">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="logo-main">OLMONT</span>
+        <span class="logo-sub">ASESORÍA LEGAL</span>
+      </div>
+
+      <div class="nav-right">
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+            <li><a href="contacto.html" style="color: var(--dorado);">Contacto</a></li> </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero-interno">
+      <div class="container">
+        <h1>Ponte en <span class="texto-dorado">Contacto</span></h1>
+        <p>Estamos aquí para escucharte. Agenda una consulta y descubre cómo nuestras soluciones legales pueden proteger e impulsar tus intereses.</p>
+      </div>
+    </section>
+
+    <section class="seccion6-contacto contacto-pagina-interna">
+      <div class="container">
+        
+        <div class="seccion6-contenido">
+
+          <div class="columna-formulario">
+            <form class="formulario-olmont" id="form-contacto" action="https://formsubmit.co/contacto@olmontlegal.com" method="POST">
+              
+              <input type="hidden" name="_subject" value="Nuevo contacto desde Web OLMONT">
+              <input type="hidden" name="_captcha" value="false">
+              <div class="fila-doble">
+                <div class="grupo-input">
+                  <label for="nombre">Nombre Completo</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="grupo-input">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+              </div>
+
+              <div class="fila-doble">
+                <div class="grupo-input">
+                  <label for="telefono">Teléfono</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="+51 999 999 999" required>
+                </div>
+                <div class="grupo-input">
+                  <label for="servicio">Servicio de Interés</label>
+                  <select id="servicio" name="servicio" required>
+                    <option value="" disabled selected>Selecciona un servicio</option>
+                    <option value="corporativo">Corporativo</option>
+                    <option value="litigios">Litigios</option>
+                    <option value="inmobiliario">Inmobiliario</option>
+                    <option value="general">Otro / General</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grupo-input">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos los detalles de tu caso..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-enviar">
+                Enviar Mensaje <i class="fa-regular fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="columna-info">
+            
+            <div class="tarjeta-info">
+              <div class="info-icono"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="info-texto">
+                <h4>Teléfono</h4>
+                <p>+51 999 999 999</p>
+              </div>
+            </div>
+
+            <div class="tarjeta-info">
+              <div class="info-icono"><i class="fa-regular fa-envelope"></i></div>
+              <div class="info-texto">
+                <h4>Email</h4>
+                <p>contacto@olmontlegal.com</p>
+              </div>
+            </div>
+
+            <div class="tarjeta-info">
+              <div class="info-icono"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-texto">
+                <h4>Dirección</h4>
+                <p>Av. Principal 123, San Isidro, Lima</p>
+              </div>
+            </div>
+
+            <div class="tarjeta-info">
+              <div class="info-icono"><i class="fa-regular fa-clock"></i></div>
+              <div class="info-texto">
+                <h4>Horario de Atención</h4>
+                <p>Lunes - Viernes: 9:00 AM - 6:00 PM</p>
+              </div>
+            </div>
+
+            <a href="https://wa.me/51999999999?text=Hola%20OLMONT,%20quisiera%20agendar%20una%20consulta." target="_blank" class="btn-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="container">
+      <div class="footer-contenido">
+
+        <div class="footer-columna info-marca">
+          <div class="footer-logo">
+            <span class="logo-main">OLMONT</span>
+            <span class="logo-sub">LEGAL</span>
+          </div>
+          <p class="footer-descripcion">
+            Firma de abogados especializada en asesoría legal disruptiva con alta especialización y profundo conocimiento de los sectores económicos.
+          </p>
+          <div class="redes-sociales">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-columna enlaces-rapidos">
+          <h3 class="footer-titulo">Enlaces Rápidos</h3>
+          <ul class="lista-footer">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-columna servicios-destacados">
+          <h3 class="footer-titulo">Servicios Destacados</h3>
+          <ul class="lista-footer">
+            <li><a href="#">Derecho Corporativo</a></li>
+            <li><a href="#">Litigios</a></li>
+            <li><a href="#">Derecho Inmobiliario</a></li>
+            <li><a href="#">Propiedad Intelectual</a></li>
+            <li><a href="#">Derecho Penal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-columna boletin">
+          <h3 class="footer-titulo">Newsletter</h3>
+          <p class="texto-boletin">Suscríbete para recibir las últimas noticias y actualizaciones legales.</p>
+          <form class="form-boletin" id="form-newsletter">
+            <div class="input-grupo-boletin">
+              <input type="email" placeholder="Tu email" required>
+              <button type="submit" class="btn-boletin">
+                <i class="fa-regular fa-envelope"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <hr class="footer-separador">
+
+      <div class="footer-inferior">
+        <p class="copyright">
+          &copy; 2024 OLMONT LEGAL. Todos los derechos reservados.
+        </p>
+        <div class="enlaces-legales">
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Términos y Condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>

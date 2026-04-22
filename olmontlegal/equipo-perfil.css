@@ -1,0 +1,217 @@
+/* =========================================
+   PLANTILLA MAESTRA: PERFIL DE EQUIPO
+========================================= */
+
+/* --- HERO ESPECÍFICO DE PERFIL --- */
+.hero-perfil {
+  background-color: var(--marron-oscuro);
+  padding: 60px 0 50px;
+  text-align: center;
+  color: var(--blanco);
+  border-bottom: 2px solid var(--dorado);
+}
+
+.hero-perfil h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero-perfil .breadcrumb {
+  font-size: 0.9rem;
+  color: var(--gris-texto);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-perfil .breadcrumb a {
+  color: var(--dorado);
+  text-decoration: none;
+}
+
+.hero-perfil .breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* --- CONTENEDOR PRINCIPAL (2 Columnas) --- */
+.seccion-perfil-detalle {
+  padding: 80px 0;
+  background-color: var(--blanco);
+}
+
+.perfil-grid {
+  display: grid;
+  /* 350px para la foto/info (izq), 1fr para la biografía (der) */
+  grid-template-columns: 350px 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* --- COLUMNA IZQUIERDA: TARJETA DE RESUMEN --- */
+.perfil-sidebar {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  border-top: 4px solid var(--dorado);
+  padding: 40px 30px;
+  text-align: center;
+  position: sticky;
+  top: 20px; /* Hace que la tarjeta te siga al hacer scroll hacia abajo */
+}
+
+.perfil-foto {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 20px;
+  border: 3px solid var(--blanco);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.perfil-sidebar h2 {
+  font-family: var(--fuente-titulo);
+  color: var(--marron-oscuro);
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.perfil-cargo {
+  color: var(--dorado);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 25px;
+}
+
+.perfil-contacto {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 25px;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 25px;
+}
+
+.perfil-contacto li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.perfil-contacto i {
+  color: var(--dorado);
+  font-size: 1.2rem;
+  width: 20px;
+  text-align: center;
+}
+
+.perfil-sidebar .btn-gold {
+  width: 100%;
+}
+
+/* --- COLUMNA DERECHA: BIOGRAFÍA --- */
+.perfil-biografia {
+  color: #4b5563;
+  line-height: 1.8;
+}
+
+.perfil-biografia h3 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.8rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 10px;
+  margin-top: 40px;
+}
+
+.perfil-biografia h3:first-child {
+  margin-top: 0;
+}
+
+.perfil-biografia p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.perfil-lista-casos {
+  list-style: none;
+}
+
+.perfil-lista-casos li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  background-color: #f9f9f9;
+  padding: 15px 20px 15px 45px;
+  border-radius: 8px;
+  border-left: 3px solid var(--dorado);
+}
+
+.perfil-lista-casos li::before {
+  content: '\f0a4'; /* Icono de flecha/mano (FontAwesome) */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  left: 15px;
+  top: 16px;
+  color: var(--dorado);
+  font-size: 1.1rem;
+}
+
+/* Lista simple para clientes/empresas */
+.perfil-lista-simple {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 10px;
+  list-style: none;
+}
+
+.perfil-lista-simple li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.9rem;
+}
+
+.perfil-lista-simple li::before {
+  content: '\f0da'; /* Flechita pequeña */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: var(--dorado);
+  font-size: 0.9rem;
+}
+
+/* --- RESPONSIVE PERFIL --- */
+@media (max-width: 992px) {
+  .perfil-grid {
+    grid-template-columns: 1fr; /* Una columna en tablets/móviles */
+  }
+  
+  .perfil-sidebar {
+    position: static; /* Quita el sticky en móviles */
+    order: -1; /* Pone la foto y cargo arriba de la biografía */
+  }
+}
+
+@media (max-width: 768px) {
+  .seccion-perfil-detalle {
+    padding: 50px 0 calc(60px + env(safe-area-inset-bottom));
+  }
+  .hero-perfil h1 {
+    font-size: 2rem;
+  }
+  .perfil-biografia h3 {
+    font-size: 1.5rem;
+  }
+  .perfil-lista-simple {
+    grid-template-columns: 1fr;
+  }
+}

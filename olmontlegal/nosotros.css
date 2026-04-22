@@ -1,0 +1,136 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS: PÁGINA "NOSOTROS"
+========================================= */
+
+/* --- HERO INTERNO --- */
+.hero-interno {
+  background-color: var(--marron-oscuro);
+  /* Ajuste: Redujimos el padding superior para equilibrar el espacio bajo el menú */
+  padding: 50px 0 50px;
+  text-align: center;
+  color: var(--blanco);
+  border-bottom: 2px solid var(--dorado);
+}
+
+.hero-interno h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-interno p {
+  color: var(--gris-texto);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- SECCIÓN HISTORIA --- */
+.seccion-historia {
+  padding: 80px 0;
+  background-color: var(--blanco);
+  color: #333;
+}
+
+.historia-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.historia-texto h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.2rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 20px;
+}
+
+.historia-texto p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #4b5563;
+}
+
+.historia-imagen img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 1px solid var(--dorado);
+}
+
+/* --- SECCIÓN MISIÓN Y VISIÓN --- */
+.seccion-mision-vision {
+  padding: 80px 0;
+  background-color: #f9f9f9;
+}
+
+.mision-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.tarjeta-mv {
+  background-color: var(--blanco);
+  padding: 40px;
+  border-radius: 12px;
+  border-left: 4px solid var(--dorado);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-mv:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta-mv i {
+  font-size: 2.5rem;
+  color: var(--dorado);
+  margin-bottom: 20px;
+}
+
+.tarjeta-mv h3 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.5rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 15px;
+}
+
+.tarjeta-mv p {
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+/* --- RESPONSIVE NOSOTROS --- */
+@media (max-width: 900px) {
+  .historia-grid,
+  .mision-vision-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .historia-imagen {
+    order: -1; /* Pone la imagen arriba en móviles */
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-interno {
+    /* Ajuste: Redujimos el padding también para celulares */
+    padding: 40px 0 40px;
+  }
+  
+  .hero-interno h1 {
+    font-size: 2.2rem;
+  }
+  
+  .historia-texto h2 {
+    font-size: 1.8rem;
+  }
+
+  /* Ajuste: Añadimos padding extra inferior para evitar problemas con la barra de navegación nativa del celular */
+  .seccion-mision-vision {
+    padding-bottom: calc(80px + env(safe-area-inset-bottom));
+  }
+}

@@ -1,0 +1,190 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS: PÁGINA "SERVICIOS"
+========================================= */
+
+/* --- HERO INTERNO (Igual al de Nosotros) --- */
+.hero-interno {
+  background-color: var(--marron-oscuro);
+  padding: 50px 0 50px;
+  text-align: center;
+  color: var(--blanco);
+  border-bottom: 2px solid var(--dorado);
+}
+
+.hero-interno h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-interno p {
+  color: var(--gris-texto);
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* --- CONTENEDORES DE CATEGORÍAS --- */
+.categoria-bloque {
+  padding: 80px 0;
+}
+
+/* Alternancia de fondos para separar visualmente */
+.fondo-blanco { background-color: var(--blanco); }
+.fondo-gris { background-color: #f9f9f9; }
+.fondo-oscuro { 
+  background-color: var(--marron-oscuro); 
+  color: var(--blanco); 
+  border-top: 1px solid rgba(208, 176, 119, 0.2); 
+}
+
+/* Encabezado de cada Categoría */
+.categoria-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.categoria-header h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: var(--marron-oscuro);
+}
+
+.fondo-oscuro .categoria-header h2 {
+  color: var(--blanco);
+}
+
+.categoria-header p {
+  font-size: 1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.fondo-oscuro .categoria-header p {
+  color: var(--gris-texto);
+}
+
+/* --- GRID DE SERVICIOS DETALLADOS --- */
+.servicios-detalle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas en escritorio para más detalle */
+  gap: 30px;
+}
+
+/* Tarjeta de Servicio Detallada */
+.tarjeta-detalle {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 35px 30px;
+  display: flex;
+  gap: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.tarjeta-detalle:hover {
+  transform: translateY(-5px);
+  border-color: var(--dorado);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Adaptación para las tarjetas en fondo oscuro (Complementarios) */
+.fondo-oscuro .tarjeta-detalle {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-color: var(--borde-card);
+}
+
+.fondo-oscuro .tarjeta-detalle:hover {
+  border-color: var(--dorado);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Icono Lateral */
+.detalle-icono {
+  width: 60px;
+  height: 60px;
+  background-color: #FDF8EC;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Evita que el icono se aplaste */
+}
+
+.fondo-oscuro .detalle-icono {
+  background-color: rgba(208, 176, 119, 0.1);
+  border: 1px solid rgba(208, 176, 119, 0.2);
+}
+
+.detalle-icono i {
+  font-size: 1.6rem;
+  color: var(--dorado);
+}
+
+/* Textos de la tarjeta */
+.detalle-texto h3 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.3rem;
+  color: var(--marron-oscuro);
+  margin-bottom: 12px;
+}
+
+.fondo-oscuro .detalle-texto h3 {
+  color: var(--blanco);
+}
+
+.detalle-texto p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.fondo-oscuro .detalle-texto p {
+  color: #b0b8c8;
+}
+
+/* Enlace/Botón sutil dentro de la tarjeta */
+.btn-leer-mas {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--dorado);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.2s ease;
+}
+
+.btn-leer-mas:hover {
+  color: var(--dorado-hover);
+}
+
+/* --- RESPONSIVE SERVICIOS --- */
+@media (max-width: 900px) {
+  .servicios-detalle-grid {
+    /* En tablets, una sola columna */
+    grid-template-columns: 1fr; 
+  }
+}
+
+@media (max-width: 768px) {
+  .categoria-bloque {
+    padding: 60px 0;
+  }
+  
+  .tarjeta-detalle {
+    flex-direction: column; /* Icono arriba, texto abajo en móviles */
+    padding: 25px 20px;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  /* Padding extra de seguridad para la última sección en celulares */
+  .categoria-bloque:last-child {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom));
+  }
+}
